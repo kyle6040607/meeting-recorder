@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 會議內容（錄音、逐字稿、筆記）與模型不進版控
+meetings/
+models/
+*.wav
+.env
+
+# uv 會自動產生，clone 後執行 uv sync 即可
+uv.lock
+.python-version
